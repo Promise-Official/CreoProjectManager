@@ -1,0 +1,50 @@
+@charset "utf-8"
+
+
+/* it was ignoring the first declaration block, so I put a useless buffer */
+	head {  color:black;  }
+	
+	
+		body {  
+		background-color:#201F23;
+		margin:25px 15px 25px 15px;
+		color:#EEEEEE; 
+		font-family:georgia; 
+		line-height:1.7;
+		font-size:clamp(12px, 2vw, 29px);
+	     }
+		 
+/* id and class rules */
+
+	.add_project {
+		position:sticky;
+		top:20px;
+		left:1100px;
+		z-index:100;
+		border-radius:30px;
+		width: 50px;
+		height:50px;
+		font-size:30px;
+	}
+	
+	.remove_project {
+		position:sticky;
+		top:20px;
+		left:1050px;
+		z-index:100;
+		border-radius:30px;
+		width: 50px;
+		height:50px;
+		font-size:30px;
+	}
+	
+	.edit_project_list {
+		position:sticky;
+		top:20px;
+		left:20px;
+		z-index:100;
+		border-radius:30px;
+		width: 50px;
+		height:50px;
+		font-size:30px;
+	}
