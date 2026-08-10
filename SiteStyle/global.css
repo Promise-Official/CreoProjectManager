@@ -22,10 +22,10 @@
 		left:1000px;
 		z-index:100;
 		color:black;
-		border-radius:50px;
-		width: 100px;
-		height:100px;
-		font-size:clamp(30px, 2vw, 40px);
+		border-radius:55px;
+		width: 120px;
+		height:120px;
+		font-size:clamp(40px, 2vw, 50px);
 	}
 	
 	.remove_project {
@@ -34,10 +34,10 @@
 		left:900px;
 		z-index:100;
 		color:black;
-		border-radius:50px;
-		width: 100px;
-		height:100px;
-		font-size:clamp(30px, 2vw, 40px);
+		border-radius:55px;
+		width: 120px;
+		height:120px;
+		font-size:clamp(40px, 2vw, 50px);
 	}
 	
 	.edit_project_list {
@@ -46,8 +46,8 @@
 		left:10px;
 		z-index:100;
 		color:black;
-		border-radius:50px;
-		width: 100px;
-		height:100px;
-		font-size:clamp(30px, 2vw, 40px);
+		border-radius:55px;
+		width: 120px;
+		height:120px;
+		font-size:clamp(40px, 2vw, 50px);
 	}
