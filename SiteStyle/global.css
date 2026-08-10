@@ -19,32 +19,35 @@
 	.add_project {
 		position:sticky;
 		top:20px;
-		left:1100px;
+		left:800px;
 		z-index:100;
-		border-radius:30px;
-		width: 50px;
-		height:50px;
-		font-size:30px;
+		color:black;
+		border-radius:55px;
+		width: 120px;
+		height:120px;
+		font-size:clamp(40px, 2vw, 50px);
 	}
 	
 	.remove_project {
 		position:sticky;
 		top:20px;
-		left:1050px;
+		left:650px;
 		z-index:100;
-		border-radius:30px;
-		width: 50px;
-		height:50px;
-		font-size:30px;
+		color:black;
+		border-radius:55px;
+		width: 120px;
+		height:120px;
+		font-size:clamp(40px, 2vw, 50px);
 	}
 	
 	.edit_project_list {
 		position:sticky;
 		top:20px;
-		left:20px;
+		left:0px;
 		z-index:100;
-		border-radius:30px;
-		width: 50px;
-		height:50px;
-		font-size:30px;
+		color:black;
+		border-radius:55px;
+		width: 120px;
+		height:120px;
+		font-size:clamp(40px, 2vw, 50px);
 	}
