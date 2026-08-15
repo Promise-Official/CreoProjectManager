@@ -4,6 +4,7 @@
 	
 	<head>
 		<meta charset="utf-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title> Creo Project Manager </title>
 		<meta name="description" content="web app to manage your projects"/>
 		<meta name="keywords" content="organizer, manager, creative, projects, todo"/>
@@ -15,19 +16,24 @@
 		
 		
 	<body>
-		<button class="add_project"> + </button>
+		<header>
+			<a href="createproject.html"> <button class="add_project"> + </button> </a>
+			<button class="remove_project"> x </button>
+			<button class="edit_project_list"> --- </button>
+		</header>
 		
-		<button class="remove_project"> - </button>
+		<div id="project_cards"> <!--container for all cards-->
+			<article>
+				<aside> </aside>
+				<p class="status"> [status] </p>
+				<div class="progress_bar"> Code </div>
+				<h2 class="title"> [Title]	| [proj type] </h2>
+			</article>
+		</div>
 		
-		<button class="edit_project_list"> --- </button>
+		<script src="Scripts/app.js"></script>
 		
 	</body>
-		
-		
-		
-		
-		
-		
 		
 		
 </html>

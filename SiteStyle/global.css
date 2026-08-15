@@ -11,10 +11,132 @@
 		color:#EEEEEE; 
 		font-family:georgia; 
 		line-height:1.7;
-		font-size:clamp(12px, 2vw, 29px);
-	     }
+		font-size:clamp(20px, 2vw, 35px);
+		}
+		
+		a {
+			color:black;
+			text-decoration:none;
+		}
+		
+		h2 {
+			position:relative;
+			left:260px;
+		}
+		
+		h3 {
+			position:relative;
+			left:230px;
+		}
+		
+		textarea {
+			position:relative;
+			left:85px;
+			font-size:clamp(35px, 2vw, 45px);
+		}
+		
+		header {
+			z-index:0;
+			position:absolute;
+			top:0px;
+			left:0px;
+			background-color:grey;
+			width:100%;
+			height:200px;
+		}
+		
+		article {
+			position:relative;
+			top:30px;
+			left:100px;
+			height:400px;
+			width:700px;
+			background-color:#EEEEEE;
+			color:black;
+			border:2px solid black;
+			border-radius:10px;
+			margin:20px;
+		}
+		
+		aside {
+			position:relative;
+			top:20px;
+			left:25px;
+			height:120px;
+			width:650px;
+			border-radius:10px;
+			background-color:grey;
+		}
+		
+		select {
+			width: 250px;
+			height: 50px;
+			position:relative;
+			left:30px;
+			font-size: 20px;
+			padding: 8px 12px;
+		}
+		
+		button {
+		margin:30px;
+		border-radius:60px;
+		width: 110px;
+		height:110px;
+		}
 		 
 /* id and class rules */
+
+
+	#projname {
+		position:absolute;
+		top: 200px;
+		height:70px;
+		width:650px;
+		font-size:clamp(55px, 2vw, 65px);
+	}
+	
+	#save {
+		position:relative;
+			left:750px;
+			width:150px;
+			height:60px;
+			border-radius:5px;
+			font-size:clamp(22px, 2vw, 28px);
+	}
+	
+	#type {
+			position:absolute;
+			top:20px;
+			left:600px;
+	}
+	
+	#stat {
+		position:relative;
+		top:30px;
+		left:200px;
+	}
+	
+	.tasop {
+			position:relative;
+			left:110px;
+			background-color: #EEEEEE;
+			color:black;
+			font-size:clamp(20px, 2vw, 30px);
+			z-index:10;
+			width:300px;
+			height:60px;
+			border:2px solid black;
+			border-radius:5px;
+		}
+	
+	.status {
+		position:relative;
+		left:10px;
+	}
+	
+	.title {
+		text-align:center;
+	}
 
 	.add_project {
 		position:relative;
@@ -51,3 +173,202 @@
 		height:110px;
 		font-size:clamp(55px, 2vw, 65px);
 	}
+	
+	.back {
+		position:relative;
+		top:20px;
+		left:20px;
+		z-index:10;
+		color:black;
+		border-radius:60px;
+		width: 110px;
+		height:110px;
+		font-size:clamp(55px, 2vw, 65px);
+	}
+	
+	
+	
+/* choose drop down menus */
+
+nav {
+		color:black;
+		font-variant:small-caps;
+		text-align:center;
+		background-color:#201F23;
+		margin: 0;
+		padding: 10px;
+		height:40px;
+		width: 400px;
+		position:relative;
+		top:-70px;
+		left: 200px;
+		z-index:100;
+		font-size:clamp (20px 2vw 35px);
+ 	   }
+	   
+#projstatus {
+	z-index:90;
+}
+	   
+
+/* styles for the top-most list */
+nav>ul {
+    display: inline-block;
+    text-align: center;
+    margin: 0;
+    padding-top: 8px;
+}
+
+/* styles for all list items anywhere in the nav area */
+nav li {
+    width: 250px;
+    margin: 0;
+    padding: 5px; 
+    float: left;
+    position: relative;
+    list-style: none;
+    z-index: 10;
+}
+
+/* styles for all hyperlinks within the nav area */
+nav a {
+   padding: 0; 
+   margin: 0;
+   display: block;
+   text-decoration: none;
+}
+
+/* styles for top-level hyperlinks in the top list */
+nav>ul>li>a {
+   text-shadow: 2px 2px 3px rgba(0,0,0,0.6); 
+}
+
+/* styles for hovering over any list item within menu */
+nav li:hover {
+   background-color:white;
+}
+
+/* styles top-level list items in top list, no hover */
+nav>ul>li {
+   border-radius: 10px;
+   background-color:#EEEEEE;
+   border:2px solid black;
+}
+
+/* styles top-level list entries in top list, w/hover */
+nav>ul>li:hover {
+   box-shadow: 8px 8px 7px rgba(0,0,0,0.6);
+   border:2px solid black;
+   border-bottom:none;
+   border-radius: 10px 10px 0 0; 
+}
+
+/* styles for any second-level list under a top item */
+nav li ul {
+   display: none; 
+   margin: 0;
+   padding: 5px;
+   width: 250px;
+   position: absolute;
+   left:-2px;
+   background-color:#EEEEEE;
+   border:2px solid black;
+   border-top:none;
+   border-radius: 0 0 10px 10px;
+   box-shadow: 8px 8px 7px rgba(0,0,0,0.6);
+   text-shadow: none;
+   font-variant:none;
+}
+
+/* styles for any second-level list item under a top item */
+nav li ul li {
+   margin: 0;
+   padding: 2px 0;    
+}
+
+/* show second-level list whenever hovers over a top item */
+nav li:hover > ul {
+   display: block;
+}
+
+
+/* make sure bottom of second-level lists stays rounded */
+nav>ul>li>ul>li:last-child {
+   border-radius: 0 0 10px 10px;
+}
+
+/* if user is hovering over home list item, change style */
+.no-other:hover {
+   border-radius: 10px 10px 10px 10px;
+   border:2px solid #784DB9;
+}
+
+/* all the color rules lol */
+
+#black {
+	background-color:#000000;
+}
+
+#grey {
+	background-color:#5C5F60;
+}
+
+#light_grey {
+	background-color:#A2A2A2;
+}
+
+#white {
+	background-color:#FFFFFF;
+}
+
+#periwinkle {
+	background-color:#8F99FC;
+}
+
+#aqua {
+	background-color:#4DD5F0;
+}
+
+#sky {
+	background-color:#BEF7FF;
+}
+
+#purple {
+	background-color:#3E2278;
+}
+
+#gold {
+	background-color:#CBAF46;
+}
+
+#indigo {
+	background-color:#29256D;
+}
+
+#steel {
+	background-color:#1B2433;
+}
+
+#sage {
+	background-color:#5CA971;
+}
+
+#crimson {
+	background-color:#3E0D0D;
+}
+
+#rose {
+	background-color:#C95E77;
+}
+
+#orange {
+	background-color:#BE873A;
+}
+
+#forest {
+	background-color:#19501B;
+}
+
+#jade {
+	background-color:#1E5F43;
+}
