@@ -19,14 +19,8 @@
 			text-decoration:none;
 		}
 		
-		h2 {
-			position:relative;
-			left:260px;
-		}
-		
-		h3 {
-			position:relative;
-			left:230px;
+		h3, h2 {
+			text-align:center;
 		}
 		
 		textarea {
@@ -87,9 +81,14 @@
 /* id and class rules */
 
 
+	#edges {
+		margin:20px 25px 20px 25px;
+	}
+	
 	#projname {
 		position:absolute;
 		top: 200px;
+		left:30%;
 		height:70px;
 		width:650px;
 		font-size:clamp(55px, 2vw, 65px);
@@ -97,7 +96,7 @@
 	
 	#save {
 		position:relative;
-			left:750px;
+			left:90%;
 			width:150px;
 			height:60px;
 			border-radius:5px;
@@ -116,9 +115,32 @@
 		left:200px;
 	}
 	
+	#display {
+		position:relative;
+		left:13%;
+		width:75%;
+		height:250px;
+		border-radius:10px;
+		background-color:#222225;
+		text-align: center;
+	}
+	
+	#add_task, #add_group {
+			position:relative;
+			left:30%;
+			background-color: #EEEEEE;
+			color:black;
+			font-size:clamp(20px, 2vw, 30px);
+			z-index:10;
+			width:300px;
+			height:60px;
+			border:2px solid black;
+			border-radius:5px;
+		}
+	
 	.tasop {
 			position:relative;
-			left:110px;
+			left:30%;
 			background-color: #EEEEEE;
 			color:black;
 			font-size:clamp(20px, 2vw, 30px);
@@ -140,8 +162,7 @@
 
 	.add_project {
 		position:relative;
-		top:20px;
-		left:800px;
+		left:90%;
 		z-index:10;
 		color:black;
 		border-radius:60px;
@@ -152,8 +173,7 @@
 	
 	.remove_project {
 		position:relative;
-		top:20px;
-		left:550px;
+		left:73%;
 		z-index:10;
 		color:black;
 		border-radius:60px;
@@ -164,8 +184,7 @@
 	
 	.edit_project_list {
 		position:relative;
-		top:20px;
-		left:-200px;
+		left:-17%;
 		z-index:10;
 		color:black;
 		border-radius:60px;

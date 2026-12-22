@@ -13,6 +13,7 @@
 		
 		
 	<body>
+		<div id="edges">
 		<a href="index.html"> <button class="back"> < </button> </a>
 		
 		<input id="projname" type="text" placeholder="Project Name...">
@@ -22,23 +23,25 @@
 		<br>
 		<br>
 		
-		<button class="color" id="black"></button>
-		<button class="color" id="grey"></button>
-		<button class="color" id="light_grey"></button>
-		<button class="color" id="white"></button>
-		<button class="color" id="periwinkle"></button>
-		<button class="color" id="aqua"></button>
-		<button class="color" id="sky"></button>
-		<button class="color" id="purple"></button>
-		<button class="color" id="gold"></button>
-		<button class="color" id="indigo"></button>
-		<button class="color" id="steel"></button>
-		<button class="color" id="sage"></button>
-		<button class="color" id="crimson"></button>
-		<button class="color" id="rose"></button>
-		<button class="color" id="orange"></button>
-		<button class="color" id="forest"></button>
-		<button class="color" id="jade"></button>
+		<p id="display"></p>
+		
+		<button class="color" id="black" data-color="#000000"></button>
+		<button class="color" id="grey" data-color="#5C5F60"></button>
+		<button class="color" id="light_grey" data-color="#A2A2A2"></button>
+		<button class="color" id="white" data-color="#FFFFFF"></button>
+		<button class="color" id="periwinkle" data-color="#8F99FC"></button>
+		<button class="color" id="aqua" data-color="#4DD5F0"></button>
+		<button class="color" id="sky" data-color="#BEF7FF"></button>
+		<button class="color" id="purple" data-color="#3E2278"></button>
+		<button class="color" id="gold" data-color="#CBAF46"></button>
+		<button class="color" id="indigo" data-color="#29256D"></button>
+		<button class="color" id="steel" data-color="#1B2433"></button>
+		<button class="color" id="sage" data-color="#5CA971"></button>
+		<button class="color" id="crimson" data-color="#3E0D0D"></button>
+		<button class="color" id="rose" data-color="#C95E77"></button>
+		<button class="color" id="orange" data-color="#BE873A"></button>
+		<button class="color" id="forest" data-color="#19501B"></button>
+		<button class="color" id="jade" data-color="#1E5F43"></button>
 		
 		<br>
 		<br>
@@ -70,9 +73,12 @@
 		<br>
 		
 		<h2> Add Tasks </h2>
-		
-		<button class="tasop"> Add check box </button>
-		<button class="tasop"> Add subsection </button>
+
+			<div id="task_groups">
+			</div>
+
+			<button id="add_task"> Add check box </button>
+			<button id="add_group"> Add subsection </button>
 		
 		<br>
 		<br>
@@ -83,7 +89,7 @@
 		<button id="save"> Save </button>
 		
 		<script src="Scripts/app.js"></script>
-		
+		</div>
 	</body>
 		
 		

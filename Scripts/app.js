@@ -34,9 +34,52 @@ function getProgress(project) {
 }
 
 
+
 // CREATE PROJECT
 
 let selectedColor = null;
+
+// TASK CREATION
+
+let taskGroups = [];
+let selectedGroup = null;
+
+const addGroupButton = document.querySelector("#add_group");
+const taskGroupContainer = document.querySelector("#task_groups");
+
+if (addGroupButton && taskGroupContainer) {
+    addGroupButton.addEventListener("click", function() {
+
+        const groupName = prompt("What would you like to name this subsection?");
+
+        if (groupName === null || groupName.trim() === "") {
+            return;
+        }
+
+        const newGroup = {
+            id: crypto.randomUUID(),
+            name: groupName.trim(),
+            tasks: []
+        };
+
+        taskGroups.push(newGroup);
+
+        selectedGroup = newGroup.id;
+
+        const groupDisplay = document.createElement("div");
+        groupDisplay.classList.add("task-group");
+
+        groupDisplay.innerHTML = `
+            <h3>${newGroup.name}</h3>
+            <div class="group-tasks"></div>
+        `;
+
+        taskGroupContainer.appendChild(groupDisplay);
+
+    });
+}
+
+//END TASK CREATION SECT
 
 const saveProjectButton = document.querySelector("#save");
 
@@ -75,6 +118,28 @@ if (saveProjectButton) {
         window.location.href = "index.html";
 
     });
+}
+
+
+// COLOR STUFF
+
+const colorButtons = document.querySelectorAll(".color");
+const colorDisplay = document.querySelector("#display");
+
+if (colorButtons && colorDisplay) {
+
+    colorButtons.forEach(function(button) {
+
+        button.addEventListener("click", function() {
+
+            selectedColor = button.dataset.color;
+
+            colorDisplay.style.backgroundColor = selectedColor;
+
+        });
+
+    });
+
 }
 
 
@@ -154,3 +219,4 @@ if (projectContent && project) {
     `;
 
 }
+
