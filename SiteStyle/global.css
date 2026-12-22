@@ -52,16 +52,6 @@
 			margin:20px;
 		}
 		
-		aside {
-			position:relative;
-			top:20px;
-			left:25px;
-			height:120px;
-			width:650px;
-			border-radius:10px;
-			background-color:grey;
-		}
-		
 		select {
 			width: 250px;
 			height: 50px;
@@ -390,4 +380,11 @@ nav>ul>li>ul>li:last-child {
 
 #jade {
 	background-color:#1E5F43;
+}
+
+
+.project-color {
+    width: 100%;
+    height: 25px;
+	 overlow:hidden;
 }

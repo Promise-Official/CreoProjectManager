@@ -199,11 +199,19 @@ function displayProjects() {
     for (const project of projects) {
 
         const card = document.createElement("div");
-
         card.classList.add("project-card");
+        
+        const colorStrip = document.createElement("div");
+colorStrip.classList.add("project-color");
+
+colorStrip.style.backgroundColor = project.color;
+
+card.appendChild(colorStrip);
         
         if (project.color) {
     card.style.backgroundColor = project.color;
+    
+    
 }
 
         card.addEventListener("click", function() {
@@ -268,3 +276,4 @@ if (projectContent && project) {
     `;
 
 }
+
