@@ -68,6 +68,7 @@ if (addGroupButton && taskGroupContainer) {
 
         const groupDisplay = document.createElement("div");
         groupDisplay.classList.add("task-group");
+        groupDisplay.dataset.groupId = newGroup.id;
 
         groupDisplay.innerHTML = `
             <h3>${newGroup.name}</h3>
@@ -75,6 +76,50 @@ if (addGroupButton && taskGroupContainer) {
         `;
 
         taskGroupContainer.appendChild(groupDisplay);
+
+    });
+}
+
+const addTaskButton = document.querySelector("#add_task");
+
+if (addTaskButton) {
+    addTaskButton.addEventListener("click", function() {
+
+        if (selectedGroup === null) {
+            alert("Please create a subsection first!");
+            return;
+        }
+
+        const taskName = prompt("What task would you like to add?");
+
+        if (taskName === null || taskName.trim() === "") {
+            return;
+        }
+
+        const group = taskGroups.find(function(group) {
+            return group.id === selectedGroup;
+        });
+
+        const newTask = {
+            id: crypto.randomUUID(),
+            name: taskName.trim(),
+            completed: false
+        };
+
+        group.tasks.push(newTask);
+
+        const groupDisplay = taskGroupContainer.querySelector(
+            `[data-group-id="${selectedGroup}"] .group-tasks`
+        );
+
+        const taskDisplay = document.createElement("p");
+
+        taskDisplay.innerHTML = `
+            <input type="checkbox">
+            ${newTask.name}
+        `;
+
+        groupDisplay.appendChild(taskDisplay);
 
     });
 }
