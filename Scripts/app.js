@@ -36,28 +36,44 @@ function getProgress(project) {
 
 // CREATE PROJECT
 
+let selectedColor = null;
+
 const saveProjectButton = document.querySelector("#save");
 
 if (saveProjectButton) {
-    saveProjectButton.addEventListener("click", function() {
+    saveProjectButton.addEventListener("click", function(event) {
 
-        const name = document.querySelector("#projname").value;
+        event.preventDefault();
+
+        const name = document.querySelector("#projname").value.trim();
         const type = document.querySelector("#projtype").value;
         const status = document.querySelector("#projstatus").value;
 
+        // Make sure the project has a name
+        if (name === "") {
+            alert("Please give your project a name!");
+            return;
+        }
+
+        // Create the project
         const newProject = {
             id: crypto.randomUUID(),
+            color: selectedColor,
             name: name,
             type: type,
             status: status,
             groups: []
         };
 
+        // Add it to our project collection
         projects.push(newProject);
 
+        // Save the collection
         localStorage.setItem("projects", JSON.stringify(projects));
 
-        console.log(projects);
+        // Return to the home screen
+        window.location.href = "index.html";
+
     });
 }
 
