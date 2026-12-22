@@ -150,7 +150,7 @@ if (saveProjectButton) {
             name: name,
             type: type,
             status: status,
-            groups: []
+            groups: taskGroups
         };
 
         // Add it to our project collection
@@ -201,6 +201,10 @@ function displayProjects() {
         const card = document.createElement("div");
 
         card.classList.add("project-card");
+        
+        if (project.color) {
+    card.style.backgroundColor = project.color;
+}
 
         card.addEventListener("click", function() {
             window.location.href = `projectpage.html?id=${project.id}`;
@@ -264,4 +268,3 @@ if (projectContent && project) {
     `;
 
 }
-
