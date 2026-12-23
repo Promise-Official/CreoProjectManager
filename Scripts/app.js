@@ -267,7 +267,4 @@ if (projectContent && project) {
         <p>Project not found.</p>
     `;
 
-    console.log("PROJECT NAME:", project.name);
-console.log("PROJECT PAGE ELEMENT:", document.querySelector("#project-name"));
-
 }
