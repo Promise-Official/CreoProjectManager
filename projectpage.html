@@ -12,38 +12,43 @@
 	</head>
 		
 		
-	<body>
-		<div id="edges">
-		<a href="index.html"> <button class="back"> < </button> </a>
-		
-		<header> Color banner </header>
-		<p id="type"> [chosen project type]
-
-		<br>
-		<br>
-		<br>
-		<p id="stat"> Status: [chosen status]
-		<br>
-		<br>
-		
-		<div id="progress_bar">
-			I dunno how to code this either lol
-		</div>
-		<br>
 	
-		<h2> Tasks </h2>
-		<article>
-			<h3> Subgroup </h3>
-			<input type="checkbox" id="task1">
-			<label for="task1"> Task 1 </label>
+<body>
+    <div id="edges">
 
-		</article>
-		
-		<br>
+        <!-- COLOR BANNER -->
+        <header id="color-banner">
+            <a href="index.html">
+                <button class="back"> &lt; </button>
+            </a>
+        </header>
 
-		<script src="Scripts/app.js"></script>
-		</div>
-	</body>
+        <!-- PROJECT INFORMATION -->
+        <h1 id="project-name">[Project Name]</h1>
+
+        <p id="type">[Project Type]</p>
+
+        <p id="stat">Status: [Project Status]</p>
+
+        <!-- PROGRESS BAR -->
+        <div id="progress_bar">
+            <div id="progress_fill"></div>
+        </div>
+
+        <p id="progress_text">0% Complete</p>
+
+        <!-- TASKS -->
+        <h2>Tasks</h2>
+
+        <div id="project-groups">
+            <!-- JavaScript will put task groups here -->
+        </div>
+
+        <script src="Scripts/app.js"></script>
+
+    </div>
+</body>
+
 		
 		
 		

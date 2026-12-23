@@ -52,16 +52,6 @@
 			margin:20px;
 		}
 		
-		aside {
-			position:relative;
-			top:20px;
-			left:25px;
-			height:120px;
-			width:650px;
-			border-radius:10px;
-			background-color:grey;
-		}
-		
 		select {
 			width: 250px;
 			height: 50px;
@@ -204,123 +194,18 @@
 		height:110px;
 		font-size:clamp(55px, 2vw, 65px);
 	}
-	
-	
-	
-/* choose drop down menus */
-
-nav {
-		color:black;
-		font-variant:small-caps;
-		text-align:center;
-		background-color:#201F23;
-		margin: 0;
-		padding: 10px;
-		height:40px;
-		width: 400px;
-		position:relative;
-		top:-70px;
-		left: 200px;
-		z-index:100;
-		font-size:clamp (20px 2vw 35px);
- 	   }
 	   
 #projstatus {
 	z-index:90;
 }
-	   
 
-/* styles for the top-most list */
-nav>ul {
-    display: inline-block;
-    text-align: center;
-    margin: 0;
-    padding-top: 8px;
-}
-
-/* styles for all list items anywhere in the nav area */
-nav li {
-    width: 250px;
-    margin: 0;
-    padding: 5px; 
-    float: left;
-    position: relative;
-    list-style: none;
-    z-index: 10;
-}
-
-/* styles for all hyperlinks within the nav area */
-nav a {
-   padding: 0; 
-   margin: 0;
-   display: block;
-   text-decoration: none;
-}
-
-/* styles for top-level hyperlinks in the top list */
-nav>ul>li>a {
-   text-shadow: 2px 2px 3px rgba(0,0,0,0.6); 
-}
-
-/* styles for hovering over any list item within menu */
-nav li:hover {
-   background-color:white;
-}
-
-/* styles top-level list items in top list, no hover */
-nav>ul>li {
-   border-radius: 10px;
-   background-color:#EEEEEE;
-   border:2px solid black;
-}
-
-/* styles top-level list entries in top list, w/hover */
-nav>ul>li:hover {
-   box-shadow: 8px 8px 7px rgba(0,0,0,0.6);
-   border:2px solid black;
-   border-bottom:none;
-   border-radius: 10px 10px 0 0; 
-}
-
-/* styles for any second-level list under a top item */
-nav li ul {
-   display: none; 
-   margin: 0;
-   padding: 5px;
-   width: 250px;
-   position: absolute;
-   left:-2px;
-   background-color:#EEEEEE;
-   border:2px solid black;
-   border-top:none;
-   border-radius: 0 0 10px 10px;
-   box-shadow: 8px 8px 7px rgba(0,0,0,0.6);
-   text-shadow: none;
-   font-variant:none;
-}
-
-/* styles for any second-level list item under a top item */
-nav li ul li {
-   margin: 0;
-   padding: 2px 0;    
-}
-
-/* show second-level list whenever hovers over a top item */
-nav li:hover > ul {
-   display: block;
+.project-color {
+    width: 100%;
+    height: 25px;
+	 overlow:hidden;
 }
 
 
-/* make sure bottom of second-level lists stays rounded */
-nav>ul>li>ul>li:last-child {
-   border-radius: 0 0 10px 10px;
-}
-
-/* if user is hovering over home list item, change style */
-.no-other:hover {
-   border-radius: 10px 10px 10px 10px;
-   border:2px solid #784DB9;
-}
 
 /* all the color rules lol */
 
@@ -391,3 +276,5 @@ nav>ul>li>ul>li:last-child {
 #jade {
 	background-color:#1E5F43;
 }
+
+

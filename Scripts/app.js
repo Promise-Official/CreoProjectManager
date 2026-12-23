@@ -199,11 +199,19 @@ function displayProjects() {
     for (const project of projects) {
 
         const card = document.createElement("div");
-
         card.classList.add("project-card");
+        
+        const colorStrip = document.createElement("div");
+colorStrip.classList.add("project-color");
+
+colorStrip.style.backgroundColor = project.color;
+
+card.appendChild(colorStrip);
         
         if (project.color) {
     card.style.backgroundColor = project.color;
+    
+    
 }
 
         card.addEventListener("click", function() {
@@ -228,6 +236,8 @@ if (projectList) {
 
 // PROJECT PAGE
 
+// PROJECT PAGE
+
 const params = new URLSearchParams(window.location.search);
 const projectId = params.get("id");
 
@@ -235,36 +245,29 @@ const project = projects.find(function(project) {
     return project.id === projectId;
 });
 
+// DISPLAY PROJECT INFORMATION
+
 if (project) {
-    console.log("Current project:", project);
-}
 
-const projectContent = document.querySelector("#project-content");
+    // Project name
+    document.querySelector("#project-name").textContent = project.name;
 
-if (projectContent && project) {
+    // Browser tab title
+    document.title = project.name;
 
-    projectContent.innerHTML = `
-        <h1>${project.name}</h1>
-        <p>${project.type}</p>
-        <p>${project.status}</p>
-        <p>Progress: ${getProgress(project)}%</p>
-    `;
+    // Project color
+    document.querySelector("#color-banner").style.backgroundColor = project.color;
 
-}
+    // Project type
+    document.querySelector("#type").textContent = project.type
+        .replaceAll("-", " ");
 
-if (projectContent && project) {
+    // Project status
+    document.querySelector("#stat").textContent = "Status: " + project.status
+        .replaceAll("-", " ");
 
-    projectContent.innerHTML = `
-        <h1>${project.name}</h1>
-        <p>${project.type}</p>
-        <p>${project.status}</p>
-        <p>Progress: ${getProgress(project)}%</p>
-    `;
+} else {
 
-} else if (projectContent) {
-
-    projectContent.innerHTML = `
-        <p>Project not found.</p>
-    `;
+    document.querySelector("#project-name").textContent = "Project not found.";
 
 }
